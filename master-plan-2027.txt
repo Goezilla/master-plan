@@ -2,3 +2,12 @@ Task to learn 2027 :
 1. Mastering Github
 2. Laravel Vibes Code
 3. Start Youtube Channel
+
+Project to build :
+1. Presensi Karyawan berbasis GPS (Absen, Izin, Cuti)
+2. Sistem Informasi Karyawan
+3. Sistem administrasi pengajuan pesangon
+4. Sistem asesmen karyawan
+5. Administrasi Perjalanan Dinas
+6. Pengadaan barang (E-Procurement)
+7. Sistem Informasi Pencatatan Penyadapan Getah dengan barcode
