@@ -1,0 +1,6 @@
+How to do :
+1. Pelajari semua video tutorial penggunaan github di channel WPU
+2. Pelajari video tutorial laravel vibes code di Youtube
+3. Gunakan repository project yang sudah berjalan
+4. Try.. Try.. Try..
+5. Never giveup
