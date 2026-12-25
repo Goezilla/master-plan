@@ -1,0 +1,9 @@
+How to do :
+1. Pelajari video tutorial di Youtube :
+    a. Tutorial github (Channel WPU : https://youtube.com/playlist?list=PLFIM0718LjIVknj6sgsSceMqlq242-jNf&si=xVcTg5-cLR9sbcLY)
+    b. Tutorial Laravel
+    b. Tutorial claude code Ai
+    
+2. Gunakan repository project yang sudah berjalan
+3. Buat portofolio project
+4. Try, error, correksi, Never giveup..
